@@ -1,5 +1,4 @@
 using GustavoPiedrahita.Data;
-using GustavoPiedrahita.Models;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
